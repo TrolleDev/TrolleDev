@@ -9,7 +9,7 @@
 
 I build the infrastructure, secure it and write the code that runs on top of it. SysAdmin with a Master's in Cloud and DevOps, plus certifications and courses in offensive and defensive cybersecurity. I also write scripts and AI agents that take over repetitive work.
 
-### Proyectos
+### Projects
 
 <p>
 <a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell"><picture>
