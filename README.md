@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-dark.svg">
+  
   <img src="assets/cabecera-light.svg" width="100%" alt="TrolleDev, Lucas Trolle Valle. SysAdmin, Cloud y DevOps, Ciberseguridad ofensiva y defensiva. 82 pruebas en CI.">
 </picture>
 
