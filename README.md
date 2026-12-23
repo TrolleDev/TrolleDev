@@ -1,5 +1,5 @@
 <picture>
-  
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-dark.svg">
   <img src="assets/cabecera-light.svg" width="100%" alt="TrolleDev, Lucas Trolle Valle. SysAdmin, Cloud y DevOps, Ciberseguridad ofensiva y defensiva. 82 pruebas en CI.">
 </picture>
 
@@ -8,10 +8,6 @@
 ### SysAdmin · Cloud & DevOps · Ciberseguridad
 
 I build the infrastructure, secure it and write the code that runs on top of it. SysAdmin with a Master's in Cloud and DevOps, plus certifications and courses in offensive and defensive cybersecurity. I also write scripts and AI agents that take over repetitive work.
-
-<!-- Cuando los tengas, quita estas dos líneas de comentario:
-[LinkedIn](https://www.linkedin.com/in/...) · [Email](mailto:...)
--->
 
 ### Proyectos
 
