@@ -9,13 +9,24 @@
 
 I build the infrastructure, secure it and write the code that runs on top of it. SysAdmin with a Master's in Cloud and DevOps, plus certifications and courses in offensive and defensive cybersecurity. I also write scripts and AI agents that take over repetitive work.
 
-[Infraestructura de servidores Linux y Windows con herramientas optimizadas para empresas](https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell) · [Servidor MCP](https://github.com/TrolleDev/TFG-Servidor-MCP)
-<!-- Cuando los tengas, añádelos a la línea de arriba:
- · [LinkedIn](https://www.linkedin.com/in/...) · [Email](mailto:...)
+<!-- Cuando los tengas, quita estas dos líneas de comentario:
+[LinkedIn](https://www.linkedin.com/in/...) · [Email](mailto:...)
 -->
 
----
+### Proyectos
 
+<p>
+<a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-linux-dark.svg">
+  <img src="assets/proyecto-linux-light.svg" width="416" alt="Linux Sysadmin: infraestructura de servidores Linux y Windows con herramientas optimizadas para empresas. Active Directory, DMZ, copias cifradas y RAID 1, con 82 pruebas en CI.">
+</picture></a>
+<a href="https://github.com/TrolleDev/TFG-Servidor-MCP"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-mcp-dark.svg">
+  <img src="assets/proyecto-mcp-light.svg" width="416" alt="Servidor MCP para Odoo, mi TFG: le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.">
+</picture></a>
+</p>
+
+---
 ### Stack
 
 <p><picture>
@@ -27,16 +38,6 @@ También:
 
 - **DevOps:** Git · CI/CD · Terraform · Ansible · Docker Compose · Nginx Proxy Manager · n8n · Zabbix · Uptime Kuma · Tailscale
 - **Ciberseguridad:** Nmap · Metasploit · Hydra · Gobuster · WPScan · fail2ban · nftables · pfSense
-
----
-
-### Proyectos
-
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [**Linux Sysadmin**](https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell) | Cuatro laboratorios de infraestructura: dominio Active Directory, DMZ, copias cifradas y RAID 1 con cambio de disco en caliente. 82 pruebas levantan los servicios y los usan. <br><br>[![CI](https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell/actions/workflows/ci.yml/badge.svg)](https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell/actions/workflows/ci.yml) | Bash · Samba · nftables · Duplicity · LVM |
-| [**Servidor MCP para Odoo**](https://github.com/TrolleDev/TFG-Servidor-MCP) | Mi TFG. Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo. El borrado viene desactivado y el acceso remoto admite token. | Python · MCP · Docker · XML-RPC |
-| **Agente de leads** <br>*en diseño* | Recibirá contactos comerciales, los puntuará con IA y hará el seguimiento. | FastAPI · Celery · PostgreSQL · Redis |
 
 ---
 
