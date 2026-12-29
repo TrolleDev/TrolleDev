@@ -19,6 +19,16 @@ Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.
 <a href="https://github.com/TrolleDev/TFG-Servidor-MCP/blob/main/server.py"><img src="assets/boton-code.svg" height="36" alt="Ver el código del servidor MCP"></a>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://github.com/TrolleDev/Agentes-de-IA"><img src="assets/portada-agentes.jpg" width="817" alt="AI Agents: Nico con una carta, Bruno con un lápiz gigante, Vera con una lupa y Carmen con una carpeta junto a su archivador."></a>
+<br><br>
+Una oficina con cuatro agentes de IA que atiende a los leads de una empresa: puntúan, redactan, archivan y hacen seguimiento. Una persona tiene siempre la última palabra.
+<br><br>
+<a href="https://github.com/TrolleDev/Agentes-de-IA"><img src="assets/boton-github.svg" height="36" alt="Ver Agentes de IA en GitHub"></a>
+<a href="https://github.com/TrolleDev/Agentes-de-IA/blob/main/docs/oficina.png"><img src="assets/boton-panel.svg" height="36" alt="Ver el panel de Agentes de IA"></a>
+</td>
+</tr>
 </table>
 
 <picture>
@@ -74,7 +84,7 @@ Un Ubuntu Server en AWS EC2 que administro yo, con cada aplicación en su conten
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/homelab-dark.svg">
-  <img src="assets/homelab-light.svg" width="100%" alt="Mi equipo entra por Tailscale a un Ubuntu Server en AWS EC2 con SSH con claves, fail2ban, parches automáticos y contenedores sin permisos extra. Docker Compose ejecuta Homarr, Uptime Kuma, Beszel, Dozzle y el agente de leads.">
+  <img src="assets/homelab-light.svg" width="100%" alt="Mi equipo entra por Tailscale a un Ubuntu Server en AWS EC2 con SSH con claves, fail2ban, parches automáticos y contenedores sin permisos extra. Docker Compose ejecuta Homarr, Uptime Kuma, Beszel, Dozzle y los agentes de IA que atienden los leads.">
 </picture>
 
 #### Aplicaciones
@@ -85,7 +95,7 @@ Un Ubuntu Server en AWS EC2 que administro yo, con cada aplicación en su conten
 | **Uptime Kuma** | Comprueba cada minuto que los servicios responden. Lo probé parando SSH a propósito y detectó la caída. |
 | **Beszel** | CPU, memoria y disco del servidor y de cada contenedor. |
 | **Dozzle** | Registros de los contenedores en directo, desde el navegador. |
-| **Agente de leads** | FastAPI recibe los contactos, Redis y Celery los procesan en segundo plano, Gemini los puntúa de 0 a 100, PostgreSQL los guarda y Odoo hace de CRM. |
+| **[Agentes&nbsp;de&nbsp;IA](https://github.com/TrolleDev/Agentes-de-IA)** | Cuatro agentes puntúan cada lead de 0 a 100, redactan la respuesta, lo apuntan en el CRM y preparan el seguimiento. Hecho con FastAPI, Redis, Celery, PostgreSQL y Gemini. |
 
 #### Hardening
 
