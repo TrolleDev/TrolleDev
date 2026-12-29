@@ -3,15 +3,15 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell"><img src="assets/portada-linux.jpg" width="395" alt="Linux Sysadmin: un pingüino con auriculares cambia un disco en un servidor. Active Directory, DMZ, copias de seguridad y RAID 1."></a>
+<a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portada-linux.jpg"><img src="assets/demo-linux.webp" width="395" alt="Linux Sysadmin: la I de LINUX es un servidor y un pingüino, subido a la L, le cambia un disco en caliente."></picture></a>
 <br><br>
-Infraestructura de servidores Linux y Windows con herramientas optimizadas para empresas.
+Infraestructura de servidores Linux y Windows con herramientas optimizadas para empresas: Active Directory, DMZ, copias cifradas y RAID 1.
 <br><br>
 <a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell"><img src="assets/boton-github.svg" height="36" alt="Ver Linux Sysadmin en GitHub"></a>
 <a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell/blob/main/assets/demo-domain.gif"><img src="assets/boton-demo.svg" height="36" alt="Ver la demo de Linux Sysadmin"></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/TrolleDev/TFG-Servidor-MCP"><img src="assets/portada-mcp.jpg" width="395" alt="MCP Server: un robot conecta con un cable una ficha de Claude y otra de Odoo."></a>
+<a href="https://github.com/TrolleDev/TFG-Servidor-MCP"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portada-mcp.jpg"><img src="assets/demo-mcp.webp" width="395" alt="MCP Server: la C es un cable que une Claude con Odoo, con un robot en medio que hace de traductor."></picture></a>
 <br><br>
 Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.
 <br><br>
@@ -21,7 +21,7 @@ Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.
 </tr>
 <tr>
 <td colspan="2" align="center">
-<a href="https://github.com/TrolleDev/Agentes-de-IA"><img src="assets/portada-agentes.jpg" width="817" alt="AI Agents: Nico con una carta, Bruno con un lápiz gigante, Vera con una lupa y Carmen con una carpeta junto a su archivador."></a>
+<a href="https://github.com/TrolleDev/Agentes-de-IA"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portada-agentes.jpg"><img src="assets/demo-agentes.webp" width="817" alt="AI Agents: una oficina en corte. Los leads recorren una cinta: Vera los puntúa, Bruno escribe la respuesta, Carmen los apunta en el CRM y Nico los envía como un avión de papel."></picture></a>
 <br><br>
 Una oficina con cuatro agentes de IA que atiende a los leads de una empresa: puntúan, redactan, archivan y hacen seguimiento. Una persona tiene siempre la última palabra.
 <br><br>
