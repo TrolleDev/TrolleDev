@@ -41,11 +41,11 @@ TEMAS = {
     "dark": dict(fondo="#0a1a1f", fondo2="#070d16", caja="#0f2a30", borde="#22484a", tinta="#f3efe6",
                  suave="#a9bac2", acento="#5eead4", otros="#5b6b73",
                  colores=dict(Shell="#00a888", Python="#338ced", Makefile="#e76624",
-                              Dockerfile="#9887ef", Go="#d28e05", HCL="#e24d8b")),
+                              Dockerfile="#9887ef", JavaScript="#d28e05", Go="#e24d8b")),
     "light": dict(fondo="#f5fbfa", fondo2="#eaf4f6", caja="#ffffff", borde="#cfe2e0", tinta="#0b1720",
                   suave="#4d5d6c", acento="#0f766e", otros="#8a99a3",
                   colores=dict(Shell="#00b894", Python="#257de0", Makefile="#f47230",
-                               Dockerfile="#6a4ce2", Go="#f2a600", HCL="#ee7fac")),
+                               Dockerfile="#6a4ce2", JavaScript="#f2a600", Go="#ee7fac")),
 }
 # Octicons (MIT), los mismos iconos que usa GHStats
 ICONOS = {
@@ -90,6 +90,13 @@ def resumir(datos, usuario):
     }
 
 
+def colorear(lista, t):
+    """Un color distinto por lenguaje: el suyo si lo tiene, o el primero que quede libre. Solo «Otros» va en gris."""
+    usados = {t["colores"][nombre] for nombre, _ in lista if nombre in t["colores"]}
+    libres = [color for color in t["colores"].values() if color not in usados]
+    return [t["otros"] if nombre == "Otros" else t["colores"].get(nombre) or libres.pop(0) for nombre, _ in lista]
+
+
 def porcentaje(parte, total):
     return f"{parte / total * 100:.1f}".replace(".", ",") + " %"
 
@@ -119,8 +126,7 @@ def tarjeta(r, t):
     tramos = [max(8.0, libre * tam / total) for _, tam in lista]
     tramos[0] -= sum(tramos) - libre
     anillo, leyenda, inicio = "", "", hueco / 2
-    for i, ((nombre, tam), tramo) in enumerate(zip(lista, tramos)):
-        color = t["colores"].get(nombre, t["otros"])
+    for i, ((nombre, tam), tramo, color) in enumerate(zip(lista, tramos, colorear(lista, t))):
         anillo += (f'<circle cx="{cx}" cy="{cy}" r="{radio}" stroke="{color}" '
                    f'stroke-dasharray="{tramo:.2f} {vuelta:.2f}" stroke-dashoffset="{-inicio:.2f}"/>')
         inicio += tramo + hueco
