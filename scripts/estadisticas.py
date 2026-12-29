@@ -1,4 +1,4 @@
-"""Dibuja las tarjetas de proyectos y de estadísticas del perfil con los datos públicos de GitHub.
+"""Dibuja la tarjeta de estadísticas del perfil con los datos públicos de GitHub.
 
 En la Action:  GITHUB_TOKEN=... python estadisticas.py TrolleDev assets
 En local:      python estadisticas.py TrolleDev assets --datos datos.json
@@ -53,21 +53,6 @@ ICONOS = {
     "commits": "M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5h-3.32zM8 10.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z",
     "repos": "M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 0 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8zm-8 11h8v1.5h-8a1 1 0 0 1 0-2z",
     "estrellas": "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z",
-}
-
-
-# Tarjetas de arriba del perfil. El texto va partido en líneas de unos 48 caracteres.
-PROYECTOS = {
-    "linux": dict(
-        repo="Linux-Sysadmin-Bash-and-Shell", titulo="Linux Sysadmin", nota="82 pruebas en CI",
-        texto=["Infraestructura de servidores Linux y Windows con", "herramientas optimizadas para empresas: Active",
-               "Directory, DMZ, copias cifradas y RAID 1."],
-        stack="Bash · Samba · nftables · Duplicity · LVM"),
-    "mcp": dict(
-        repo="TFG-Servidor-MCP", titulo="Servidor MCP para Odoo", nota="TFG",
-        texto=["Le pides a Claude o Gemini «crea una tarea para", "el viernes» y aparece en Odoo. El borrado viene",
-               "desactivado y el acceso remoto admite token."],
-        stack="Python · MCP · Docker · XML-RPC"),
 }
 
 
@@ -175,40 +160,6 @@ text{{font-family:{FUENTE};fill:{t["tinta"]}}}
 '''
 
 
-def proyecto(p, repo, t):
-    """Tarjeta de un repositorio, parecida a las que GitHub fija al final del perfil."""
-    lenguaje = repo["languages"]["edges"][0]["node"]["name"]
-    color, estrellas = t["colores"].get(lenguaje, t["otros"]), repo["stargazerCount"]
-    lineas = "".join(f'<text class="d" x="22" y="{74 + i * 22}">{escape(linea)}</text>'
-                     for i, linea in enumerate(p["texto"]))
-    fin = 40 + len(lenguaje) * 8.2  # donde acaba el nombre del lenguaje, aproximado
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 212" role="img" aria-labelledby="t d">
-<title id="t">{escape(p["titulo"])}</title>
-<desc id="d">{escape(" ".join(p["texto"]))} {escape(p["stack"])}. {estrellas} estrellas.</desc>
-<defs>
-<linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["fondo"]}"/><stop offset="1" stop-color="{t["fondo2"]}"/></linearGradient>
-<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d8a74"/><stop offset=".5" stop-color="#17635f"/><stop offset="1" stop-color="#25589a"/></linearGradient>
-</defs>
-<style>
-text{{font-family:{FUENTE};fill:{t["tinta"]}}}
-.h{{font-size:20px;font-weight:700;fill:{t["acento"]}}}
-.d{{font-size:15px}}
-.k{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;fill:{t["suave"]}}}
-.s{{font-size:14.5px;fill:{t["suave"]}}}
-</style>
-<rect x="1.25" y="1.25" width="413.5" height="201.5" rx="16" fill="url(#f)" stroke="url(#b)" stroke-width="2.5"/>
-<svg x="22" y="25" width="19" height="19" viewBox="0 0 16 16"><path fill="{t["acento"]}" d="{ICONOS["repos"]}"/></svg>
-<text class="h" x="50" y="41">{escape(p["titulo"])}</text>
-{lineas}
-<text class="k" x="22" y="149">{escape(p["stack"])}</text>
-<circle cx="28" cy="177" r="6" fill="{color}"/><text class="s" x="40" y="182">{escape(lenguaje)}</text>
-<svg x="{fin + 14:.0f}" y="169" width="15" height="15" viewBox="0 0 16 16"><path fill="{t["suave"]}" d="{ICONOS["estrellas"]}"/></svg>
-<text class="s" x="{fin + 34:.0f}" y="182">{estrellas}</text>
-<text class="s" x="394" y="182" text-anchor="end">{escape(p["nota"])}</text>
-</svg>
-'''
-
-
 def main():
     usuario, salida = sys.argv[1], Path(sys.argv[2])
     if "--datos" in sys.argv:
@@ -216,13 +167,8 @@ def main():
     else:
         datos = descargar(usuario, os.environ["GITHUB_TOKEN"])
     resumen = resumir(datos, usuario)
-    repos = {repo["name"]: repo for repo in datos["repositories"]["nodes"]}
-    # Primero se dibujan todas y después se guardan: si algo falla, se conservan las anteriores
-    tarjetas = {}
-    for tema, colores in TEMAS.items():
-        tarjetas[f"estadisticas-{tema}.svg"] = tarjeta(resumen, colores)
-        for clave, p in PROYECTOS.items():
-            tarjetas[f"proyecto-{clave}-{tema}.svg"] = proyecto(p, repos[p["repo"]], colores)
+    # Primero se dibujan las dos y después se guardan: si algo falla, se conservan las anteriores
+    tarjetas = {f"estadisticas-{tema}.svg": tarjeta(resumen, colores) for tema, colores in TEMAS.items()}
     for archivo, svg in tarjetas.items():
         (salida / archivo).write_text(svg, encoding="utf-8", newline="\n")
     print(resumen)
