@@ -8,7 +8,7 @@
 Infraestructura de servidores Linux y Windows con herramientas optimizadas para empresas: Active Directory, DMZ, copias cifradas y RAID 1.
 <br><br>
 <a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell"><img src="assets/boton-github.svg" height="36" alt="Ver Linux Sysadmin en GitHub"></a>
-<a href="https://github.com/TrolleDev/Linux-Sysadmin-Bash-and-Shell/blob/main/assets/demo-domain.gif"><img src="assets/boton-demo.svg" height="36" alt="Ver la demo de Linux Sysadmin"></a>
+<a href="https://github.com/TrolleDev/TrolleDev/blob/main/demos/linux.md"><img src="assets/boton-demo.svg" height="36" alt="Ver el vídeo de Linux Sysadmin"></a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/TrolleDev/TFG-Servidor-MCP"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portada-mcp.jpg"><img src="assets/demo-mcp.webp" width="395" alt="MCP Server: la C es un cable que une Claude con Odoo, con un robot en medio que hace de traductor."></picture></a>
@@ -16,17 +16,17 @@ Infraestructura de servidores Linux y Windows con herramientas optimizadas para 
 Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.
 <br><br>
 <a href="https://github.com/TrolleDev/TFG-Servidor-MCP"><img src="assets/boton-github.svg" height="36" alt="Ver el servidor MCP en GitHub"></a>
-<a href="https://github.com/TrolleDev/TFG-Servidor-MCP/blob/main/server.py"><img src="assets/boton-code.svg" height="36" alt="Ver el código del servidor MCP"></a>
+<a href="https://github.com/TrolleDev/TrolleDev/blob/main/demos/mcp.md"><img src="assets/boton-demo.svg" height="36" alt="Ver el vídeo del servidor MCP"></a>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<a href="https://github.com/TrolleDev/Agentes-de-IA"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portada-agentes.jpg"><img src="assets/demo-agentes.webp" width="817" alt="AI Agents: una oficina en corte. Los leads recorren una cinta: Vera los puntúa, Bruno escribe la respuesta, Carmen los apunta en el CRM y Nico los envía como un avión de papel."></picture></a>
+<a href="https://github.com/TrolleDev/Agentes-de-IA"><img src="assets/panel-agentes.webp" width="817" alt="El panel de Agentes de IA: una oficina con Vera, Leo, Bruno, Carmen y Nico, la lista de leads por gravedad y la respuesta preparada para el cliente."></a>
 <br><br>
-Una oficina con cuatro agentes de IA que atiende a los leads de una empresa: puntúan, redactan, archivan y hacen seguimiento. Una persona tiene siempre la última palabra.
+Una oficina con cinco agentes de IA que atiende los avisos de una empresa: miden la gravedad, preparan los pasos, redactan la respuesta, la apuntan en Odoo y hacen seguimiento. Una persona tiene siempre la última palabra.
 <br><br>
 <a href="https://github.com/TrolleDev/Agentes-de-IA"><img src="assets/boton-github.svg" height="36" alt="Ver Agentes de IA en GitHub"></a>
-<a href="https://github.com/TrolleDev/Agentes-de-IA/blob/main/docs/oficina.png"><img src="assets/boton-panel.svg" height="36" alt="Ver el panel de Agentes de IA"></a>
+<a href="https://github.com/TrolleDev/TrolleDev/blob/main/demos/agentes.md"><img src="assets/boton-demo.svg" height="36" alt="Ver el vídeo de Agentes de IA"></a>
 </td>
 </tr>
 </table>
@@ -95,7 +95,7 @@ Un Ubuntu Server en AWS EC2 que administro yo, con cada aplicación en su conten
 | **Uptime Kuma** | Comprueba cada minuto que los servicios responden. Lo probé parando SSH a propósito y detectó la caída. |
 | **Beszel** | CPU, memoria y disco del servidor y de cada contenedor. |
 | **Dozzle** | Registros de los contenedores en directo, desde el navegador. |
-| **[Agentes&nbsp;de&nbsp;IA](https://github.com/TrolleDev/Agentes-de-IA)** | Cuatro agentes puntúan cada lead de 0 a 100, redactan la respuesta, lo apuntan en el CRM y preparan el seguimiento. Hecho con FastAPI, Redis, Celery, PostgreSQL y Gemini. |
+| **[Agentes&nbsp;de&nbsp;IA](https://github.com/TrolleDev/Agentes-de-IA)** | Cinco agentes miden la gravedad de cada aviso, preparan los pasos, redactan la respuesta, la apuntan en Odoo y hacen seguimiento. Hecho con FastAPI, Redis, Celery, PostgreSQL y Gemini. |
 
 #### Hardening
 
