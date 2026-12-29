@@ -16,7 +16,6 @@ Infraestructura de servidores Linux y Windows con herramientas optimizadas para 
 Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.
 <br><br>
 <a href="https://github.com/TrolleDev/TFG-Servidor-MCP"><img src="assets/boton-github.svg" height="36" alt="Ver el servidor MCP en GitHub"></a>
-<a href="https://github.com/TrolleDev/TrolleDev/blob/main/demos/mcp.md"><img src="assets/boton-demo.svg" height="36" alt="Ver el vídeo del servidor MCP"></a>
 </td>
 </tr>
 <tr>
@@ -26,7 +25,6 @@ Le pides a Claude o Gemini «crea una tarea para el viernes» y aparece en Odoo.
 Una oficina con cinco agentes de IA que atiende los avisos de una empresa: miden la gravedad, preparan los pasos, redactan la respuesta, la apuntan en Odoo y hacen seguimiento. Una persona tiene siempre la última palabra.
 <br><br>
 <a href="https://github.com/TrolleDev/Agentes-de-IA"><img src="assets/boton-github.svg" height="36" alt="Ver Agentes de IA en GitHub"></a>
-<a href="https://github.com/TrolleDev/TrolleDev/blob/main/demos/agentes.md"><img src="assets/boton-demo.svg" height="36" alt="Ver el vídeo de Agentes de IA"></a>
 </td>
 </tr>
 </table>
