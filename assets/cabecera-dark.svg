@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 536" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 166 1200 332" role="img" aria-labelledby="t d">
 <title id="t">TrolleDev, Lucas Trolle Valle</title>
-<desc id="d">SysAdmin, Cloud y DevOps, Ciberseguridad ofensiva y defensiva. 82 pruebas en CI. Linux, Bash, Python, Docker, AWS y Wazuh.</desc>
+<desc id="d">SysAdmin, Cloud &amp; DevOps, offensive &amp; defensive cybersecurity. 82 pruebas en CI. Linux, Bash, Python, Docker, AWS y Wazuh.</desc>
 <defs>
-<pattern id="p" x="11.70" y="8" width="5.55" height="5.55" patternUnits="userSpaceOnUse"><rect x=".7" y=".7" width="4.15" height="4.15" rx=".7" fill="#fff"/></pattern>
-<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="176"><path d="M11.7 8.0h111.0v22.2h-111.0zM56.1 30.2h22.2v22.2h-22.2zM56.1 52.4h22.2v22.2h-22.2zM56.1 74.6h22.2v22.2h-22.2zM56.1 96.8h22.2v22.2h-22.2zM56.1 119.0h22.2v22.2h-22.2zM56.1 141.2h22.2v22.2h-22.2zM144.9 8.0h88.8v22.2h-88.8zM144.9 30.2h22.2v22.2h-22.2zM233.7 30.2h22.2v22.2h-22.2zM144.9 52.4h22.2v22.2h-22.2zM233.7 52.4h22.2v22.2h-22.2zM144.9 74.6h88.8v22.2h-88.8zM144.9 96.8h22.2v22.2h-22.2zM189.3 96.8h22.2v22.2h-22.2zM144.9 119.0h22.2v22.2h-22.2zM211.5 119.0h22.2v22.2h-22.2zM144.9 141.2h22.2v22.2h-22.2zM233.7 141.2h22.2v22.2h-22.2zM300.3 8.0h66.6v22.2h-66.6zM278.1 30.2h22.2v22.2h-22.2zM366.9 30.2h22.2v22.2h-22.2zM278.1 52.4h22.2v22.2h-22.2zM366.9 52.4h22.2v22.2h-22.2zM278.1 74.6h22.2v22.2h-22.2zM366.9 74.6h22.2v22.2h-22.2zM278.1 96.8h22.2v22.2h-22.2zM366.9 96.8h22.2v22.2h-22.2zM278.1 119.0h22.2v22.2h-22.2zM366.9 119.0h22.2v22.2h-22.2zM300.3 141.2h66.6v22.2h-66.6zM411.3 8.0h22.2v22.2h-22.2zM411.3 30.2h22.2v22.2h-22.2zM411.3 52.4h22.2v22.2h-22.2zM411.3 74.6h22.2v22.2h-22.2zM411.3 96.8h22.2v22.2h-22.2zM411.3 119.0h22.2v22.2h-22.2zM411.3 141.2h111.0v22.2h-111.0zM544.5 8.0h22.2v22.2h-22.2zM544.5 30.2h22.2v22.2h-22.2zM544.5 52.4h22.2v22.2h-22.2zM544.5 74.6h22.2v22.2h-22.2zM544.5 96.8h22.2v22.2h-22.2zM544.5 119.0h22.2v22.2h-22.2zM544.5 141.2h111.0v22.2h-111.0zM677.7 8.0h111.0v22.2h-111.0zM677.7 30.2h22.2v22.2h-22.2zM677.7 52.4h22.2v22.2h-22.2zM677.7 74.6h88.8v22.2h-88.8zM677.7 96.8h22.2v22.2h-22.2zM677.7 119.0h22.2v22.2h-22.2zM677.7 141.2h111.0v22.2h-111.0zM810.9 8.0h88.8v22.2h-88.8zM810.9 30.2h22.2v22.2h-22.2zM899.7 30.2h22.2v22.2h-22.2zM810.9 52.4h22.2v22.2h-22.2zM899.7 52.4h22.2v22.2h-22.2zM810.9 74.6h22.2v22.2h-22.2zM899.7 74.6h22.2v22.2h-22.2zM810.9 96.8h22.2v22.2h-22.2zM899.7 96.8h22.2v22.2h-22.2zM810.9 119.0h22.2v22.2h-22.2zM899.7 119.0h22.2v22.2h-22.2zM810.9 141.2h88.8v22.2h-88.8zM944.1 8.0h111.0v22.2h-111.0zM944.1 30.2h22.2v22.2h-22.2zM944.1 52.4h22.2v22.2h-22.2zM944.1 74.6h88.8v22.2h-88.8zM944.1 96.8h22.2v22.2h-22.2zM944.1 119.0h22.2v22.2h-22.2zM944.1 141.2h111.0v22.2h-111.0zM1077.3 8.0h22.2v22.2h-22.2zM1166.1 8.0h22.2v22.2h-22.2zM1077.3 30.2h22.2v22.2h-22.2zM1166.1 30.2h22.2v22.2h-22.2zM1077.3 52.4h22.2v22.2h-22.2zM1166.1 52.4h22.2v22.2h-22.2zM1077.3 74.6h22.2v22.2h-22.2zM1166.1 74.6h22.2v22.2h-22.2zM1077.3 96.8h22.2v22.2h-22.2zM1166.1 96.8h22.2v22.2h-22.2zM1099.5 119.0h22.2v22.2h-22.2zM1143.9 119.0h22.2v22.2h-22.2zM1121.7 141.2h22.2v22.2h-22.2z" fill="url(#p)"/></mask>
-<linearGradient id="sw"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
 <linearGradient id="fr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d8a74"/><stop offset=".5" stop-color="#17635f"/><stop offset="1" stop-color="#25589a"/></linearGradient>
 <linearGradient id="in" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1a1f"/><stop offset="1" stop-color="#070d16"/></linearGradient>
 <clipPath id="c"><circle cx="146" cy="290" r="68"/></clipPath>
@@ -19,18 +16,12 @@
 .hd{font-size:23px;letter-spacing:2px;fill:#5eead4}
 .lb{font-size:16px;letter-spacing:2px;fill:#a9bac2}
 .ur{font-size:17px;fill:#8fa3ad}
-.on{animation:on 1.1s steps(24) both}
-.sw{transform:translateX(-420px);animation:sw 6s 1.3s ease-in-out infinite}
 .run{fill:none;stroke:#a7f3e4;stroke-width:4;stroke-linecap:round;stroke-dasharray:7 93;stroke-dashoffset:0;animation:run 7s linear infinite}
 .orb{fill:none;stroke:#5eead4;stroke-width:4;stroke-linecap:round;stroke-dasharray:62 38;transform-origin:146px 290px;animation:orb 9s linear infinite}
-@keyframes on{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes sw{from{transform:translateX(-420px)}55%,to{transform:translateX(1220px)}}
 @keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 @keyframes orb{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.on,.sw,.run,.orb{animation:none}}
+@media (prefers-reduced-motion:reduce){.run,.orb{animation:none}}
 </style>
-<g class="on"><g mask="url(#m)"><rect width="1200" height="176" fill="#f3efe6"/><rect class="sw" width="400" height="176" fill="url(#sw)"/></g></g>
-<g transform="translate(0 36)">
 <rect x="2" y="168" width="1196" height="328" rx="30" fill="url(#fr)"/>
 <rect class="run" pathLength="100" x="15" y="181" width="1170" height="302" rx="24"/>
 <rect x="28" y="194" width="1144" height="276" rx="18" fill="url(#in)" stroke="#2b7f76" stroke-width="2"/>
@@ -39,10 +30,9 @@
 <circle class="orb" pathLength="100" cx="146" cy="290" r="76"/>
 <text class="hd" x="252" y="246">Lucas Trolle Valle</text>
 <text class="nm" x="249" y="311">TrolleDev</text>
-<text class="bi" x="252" y="354">SysAdmin | Cloud &amp; DevOps | Ciberseguridad ofensiva y defensiva</text>
+<text class="bi" x="252" y="354">SysAdmin | Cloud &amp; DevOps | Offensive &amp; defensive cybersecurity</text>
 <text class="ct" x="1056" y="274" text-anchor="middle">82</text>
 <text class="lb" x="1057" y="304" text-anchor="middle">PRUEBAS EN CI</text>
 <rect x="66" y="402" width="104" height="42" rx="21" fill="#0f2a30" stroke="#2f6f6b" stroke-width="2"/><text class="pl" x="118.0" y="430" text-anchor="middle">Linux</text><rect x="184" y="402" width="92" height="42" rx="21" fill="#0f2a30" stroke="#2f6f6b" stroke-width="2"/><text class="pl" x="230.0" y="430" text-anchor="middle">Bash</text><rect x="290" y="402" width="116" height="42" rx="21" fill="#0f2a30" stroke="#2f6f6b" stroke-width="2"/><text class="pl" x="348.0" y="430" text-anchor="middle">Python</text><rect x="420" y="402" width="116" height="42" rx="21" fill="#0f2a30" stroke="#2f6f6b" stroke-width="2"/><text class="pl" x="478.0" y="430" text-anchor="middle">Docker</text><rect x="550" y="402" width="80" height="42" rx="21" fill="#0f2a30" stroke="#2f6f6b" stroke-width="2"/><text class="pl" x="590.0" y="430" text-anchor="middle">AWS</text><rect x="644" y="402" width="104" height="42" rx="21" fill="#0f2a30" stroke="#2f6f6b" stroke-width="2"/><text class="pl" x="696.0" y="430" text-anchor="middle">Wazuh</text>
 <text class="ur" x="1138" y="430" text-anchor="end">github.com/TrolleDev</text>
-</g>
 </svg>
