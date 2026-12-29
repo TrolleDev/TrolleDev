@@ -1,0 +1,41 @@
+# Actualiza cada día la tarjeta de estadísticas con los datos públicos de GitHub.
+# Si algo falla, se conserva la última tarjeta buena.
+name: Estadísticas
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estadisticas
+  cancel-in-progress: false
+
+jobs:
+  tarjeta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Dibujar la tarjeta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/estadisticas.py "$GITHUB_REPOSITORY_OWNER" assets
+
+      - name: Guardar los cambios
+        run: |
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar estadísticas"
+          git push
